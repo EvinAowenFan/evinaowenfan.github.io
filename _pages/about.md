@@ -23,7 +23,7 @@ Upcoming events
 
 - Chromatic Winter Seminar 2027: Chromatic Galois descent.
 
-  We are planning to learn Galois extension in chromatic layers and its application to the algebraic K-theory, basically follow the work of [Carmeli-Schlank-Yanovski](https://arxiv.org/abs/2103.02471) and [Ben-Moshe-Carmeli-Schlank-Yanovski](https://arxiv.org/abs/2309.07123). Topics and schedules will be determined later.
+  We are planning to learn Galois extension in chromatic layers and its application to the algebraic K-theory, basically covering the work of [Carmeli-Schlank-Yanovski](https://arxiv.org/abs/2103.02471) and [Ben-Moshe-Carmeli-Schlank-Yanovski](https://arxiv.org/abs/2309.07123). Topics and schedules will be determined later.
 
 Past events
 ------
