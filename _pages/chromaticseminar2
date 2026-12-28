@@ -1,1 +1,77 @@
+---
+layout: archive
+title: "Chromatic Winter Seminar: Nullstellensatz"
+permalink: /chromaticseminar2/
+author_profile: true
+---
 
+In this short seminar we are going to learn several recent works of Ben-Moshe-Carmeli-Schlank-Yanovski over chromatic Galois descent and redshift. Here is our plan.
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <thead style="background-color: #f2f2f2;">
+    <tr>
+      <th></th>
+      <th>Date</th>
+      <th>Speaker</th>
+      <th>Institution</th>
+      <th>Title</th>
+      <th>Recording</th>
+      <th>Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Talk 1</td>
+      <td></td>
+      <td>Aowen Fan</td>
+      <td>Chinese Academy of Sciences</td>
+      <td>Introduction</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Talk 2</td>
+      <td></td>
+      <td>TBD</td>
+      <td></td>
+      <td>Recollection of Spectral Galois Extensions</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Talk 3</td>
+      <td></td>
+      <td>Kehao Cheng</td>
+      <td>Peking University</td>
+      <td>Cyclotomic and Higher Cyclotomic Extensions</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Talk 4</td>
+      <td></td>
+      <td>Zhenpeng Li</td>
+      <td>UWisconsin-Madisen</td>
+      <td>Descent for Chromatic Localized K-theory</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Talk 5</td>
+      <td></td>
+      <td>Yifan Jin</td>
+      <td>Beijing Normal University</td>
+      <td>Cyclotomic Redshift</td>
+      <td></td>
+      <td></td>
+    </tr>
+     <tr>
+      <td>Talk 6</td>
+      <td>TBD</td>
+      <td></td>
+      <td></td>
+      <td>Hyperdescent and Further Applications</td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
